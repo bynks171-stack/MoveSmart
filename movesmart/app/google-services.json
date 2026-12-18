@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "put your firebase project number here",
+    "project_id": "put your firebase project id here",
+    "storage_bucket": "put your firebase storage bucket here"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "put your firebase mobile sdk app id here",
+        "android_client_info": {
+          "package_name": "com.example.movesmart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "put your firebase api key here"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
